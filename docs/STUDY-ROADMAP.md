@@ -22,3 +22,4 @@
 | 16 | Mock interviews and revision |
 
 Projects: Java playground, wallet REST API, distributed payments, concurrency benchmark, AI transaction assistant. Use synthetic data. DSA progresses through hashing, two pointers, sliding windows, lists, stacks, binary search, trees, heaps, graphs and DP.
+

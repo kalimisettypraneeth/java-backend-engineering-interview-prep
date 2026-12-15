@@ -1,13 +1,13 @@
 # Java Backend Engineering Interview Preparation
 
-Comprehensive Java, Spring Boot, DSA, distributed systems, system design and AI engineering study workspace for senior software engineering interviews.
+All study content and website files live in [docs/](docs/README.md).
 
-- [80-day roadmap](STUDY-ROADMAP.md)
-- [Progress tracker](PROGRESS.md)
-- [Day 1 lesson](daily-lessons/week-01/day-01/README.md)
+- [Day 1 lesson](docs/daily-lessons/week-01/day-01/README.md)
+- [16-week roadmap](docs/STUDY-ROADMAP.md)
+- [Progress tracker](docs/PROGRESS.md)
+- [Publishing and maintenance](PUBLISHING.md)
 
-December 14, 2026 – April 2, 2027. Monday–Friday, 3 hours/day. Use JDK 21 as baseline. Attempt exercises before solutions. No proprietary code or real customer data.
+Configure GitHub Pages to deploy from **master /docs**. Expected site: https://kalimisettypraneeth.github.io/java-backend-engineering-interview-prep/
 
-## Study website
+Lesson completion is learner-confirmed. Browser checklists do not change repository progress. Public synthetic examples only.
 
-The Pages-ready copy is in [docs/](docs/). Follow [GitHub Pages setup instructions](PUBLISHING.md) to publish from **master /docs**. Original lessons and learner progress are preserved.

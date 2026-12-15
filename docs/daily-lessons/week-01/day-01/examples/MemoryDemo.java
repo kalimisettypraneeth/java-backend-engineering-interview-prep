@@ -12,3 +12,4 @@ public class MemoryDemo {
         System.out.println(account.balance);
     }
 }
+

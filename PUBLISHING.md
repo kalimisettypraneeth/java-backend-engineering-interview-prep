@@ -1,19 +1,20 @@
-# Enable the study site on GitHub Pages
+# Publishing the study site
 
-1. Open [Settings → Pages](https://github.com/kalimisettypraneeth/java-backend-engineering-interview-prep/settings/pages).
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Choose **master** and **/docs**, then **Save**.
-4. Wait for the **pages build and deployment** workflow in Actions to succeed.
-5. Open https://kalimisettypraneeth.github.io/java-backend-engineering-interview-prep/ and follow the Day 1, roadmap and progress links.
+Enable GitHub Pages in Settings → Pages: Deploy from a branch → master → /docs → Save.
 
-The address above is the expected address; deployment is not yet enabled or verified.
+Expected address: https://kalimisettypraneeth.github.io/java-backend-engineering-interview-prep/
 
-## Content and maintenance
+All content, examples, progress, layout, scripts and build configuration belong in docs/. Only this guide and the repository overview belong outside docs/. Do not maintain mirrored lesson trees.
 
-The docs/ folder contains a copy of all currently available study content, plus the Jekyll reading layout. Original study files and progress are preserved. The current Day 1 is the original starter; the expanded lesson from the preceding chat is not present in the accessible source and has not been imported.
+## Daily publishing
 
-For every new lesson, keep the original daily-lessons/week-NN/day-NN/ files and mirror them under docs/daily-lessons/week-NN/day-NN/. Copy all supporting chapters, diagrams, examples, exercises, quiz, answers, references and checklists. Update both root README.md and docs/README.md with lesson links. Mirror progress only from learner-confirmed updates. The site sidebar automatically discovers lesson README files.
+Read docs/README.md, docs/STUDY-ROADMAP.md, docs/PROGRESS.md and existing lesson files before editing. Write the next weekday lesson under docs/daily-lessons/week-NN/day-NN/. Include in-depth chapters, compilable examples, exercises, separate explained solutions, DSA reasoning, quiz, references and checklist. Link from docs/README.md. The sidebar discovers lesson README files automatically.
 
-The docs/_config.yml and docs/_layouts/study.html provide responsive reading, heading navigation, syntax highlighting, print styling and Mermaid rendering. Relative Markdown links are rewritten by Jekyll. Java source remains available as files.
+Use the shared study layout and working browser interactions where they clarify the lesson. Save browser checklist state locally and do not infer learner completion from publication or quiz scores. Preserve user edits; only update repository progress after learner confirmation.
 
-Publish public synthetic content only. Never include employer/customer content or credentials. After future commits, verify the Pages workflow and live lesson URL before reporting publication.
+Commit daily lessons to master without force-pushing. Verify the Pages workflow and actual live lesson URL before claiming deployment. If unavailable, report the actual commit and repository link with a clear deployment status. The user controls initial Pages activation.
+
+Day 1 includes the complete supplied reading text, retained verbatim as source.txt. Missing interactive panels in that pasted export were reconstructed in the reader; explained answers are in expanded-solutions.md. Existing examples are preserved. The old short starter is superseded by the complete lesson and remains recoverable in Git history.
+
+Use public synthetic material only. Never publish credentials, employer code or real customer data.
+
