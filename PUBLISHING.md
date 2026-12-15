@@ -1,30 +1,19 @@
-# Study site publishing
+# Enable the study site on GitHub Pages
 
-The existing Markdown lessons remain the source of truth. GitHub Pages builds the site with Jekyll, including automatic lesson navigation, heading navigation, code formatting, responsive reading, print styles and Mermaid diagrams.
+1. Open [Settings → Pages](https://github.com/kalimisettypraneeth/java-backend-engineering-interview-prep/settings/pages).
+2. Under **Build and deployment**, choose **Deploy from a branch**.
+3. Choose **master** and **/docs**, then **Save**.
+4. Wait for the **pages build and deployment** workflow in Actions to succeed.
+5. Open https://kalimisettypraneeth.github.io/java-backend-engineering-interview-prep/ and follow the Day 1, roadmap and progress links.
 
-## One-time Pages setup
+The address above is the expected address; deployment is not yet enabled or verified.
 
-In repository Settings → Pages, select **Deploy from a branch**, **master**, **/(root)** and Save. Wait for the Pages build to succeed.
+## Content and maintenance
 
-Expected address after successful deployment:
-https://kalimisettypraneeth.github.io/java-backend-engineering-interview-prep/
+The docs/ folder contains a copy of all currently available study content, plus the Jekyll reading layout. Original study files and progress are preserved. The current Day 1 is the original starter; the expanded lesson from the preceding chat is not present in the accessible source and has not been imported.
 
-This address is not evidence that deployment succeeded. Verify the Actions Pages build and open the live site before reporting publication.
+For every new lesson, keep the original daily-lessons/week-NN/day-NN/ files and mirror them under docs/daily-lessons/week-NN/day-NN/. Copy all supporting chapters, diagrams, examples, exercises, quiz, answers, references and checklists. Update both root README.md and docs/README.md with lesson links. Mirror progress only from learner-confirmed updates. The site sidebar automatically discovers lesson README files.
 
-## Future lessons
+The docs/_config.yml and docs/_layouts/study.html provide responsive reading, heading navigation, syntax highlighting, print styling and Mermaid rendering. Relative Markdown links are rewritten by Jekyll. Java source remains available as files.
 
-1. Read README.md, STUDY-ROADMAP.md, PROGRESS.md and the current lesson before editing.
-2. Store a lesson in daily-lessons/week-NN/day-NN/README.md and link concepts.md, exercises.md, solutions.md, interview-questions.md and examples as applicable.
-3. Use relative Markdown links. The Pages relative-links plugin rewrites them to generated pages. Java source files remain downloadable.
-4. Navigation discovers each lesson README automatically. Link the lesson from the root README as well.
-5. Preserve user edits and never infer learner completion.
-6. Commit to master without force-pushing. Verify the build and live lesson URL.
-7. Publish only public synthetic content. Do not include credentials or employer/customer material.
-
-## Day 1 source status
-
-The repository contains the original short Day 1 starter. The expanded lesson from the referenced ChatGPT chat was not retrievable through the chat reader (only content-reference markers were returned). Do not label the starter as the complete expanded lesson. Import that lesson when its text is available, preserving all chapters, examples, diagrams, DSA, quiz, answers, references and checklist.
-
-## Local preview
-
-With a supported Ruby installation: bundle install, then bundle exec jekyll serve --baseurl /java-backend-engineering-interview-prep.
+Publish public synthetic content only. Never include employer/customer content or credentials. After future commits, verify the Pages workflow and live lesson URL before reporting publication.

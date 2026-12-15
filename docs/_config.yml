@@ -1,0 +1,27 @@
+title: Java Backend Study
+description: A 16-week path to senior Java and backend interviews
+url: https://kalimisettypraneeth.github.io
+baseurl: /java-backend-engineering-interview-prep
+markdown: kramdown
+highlighter: rouge
+plugins:
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-relative-links
+optional_front_matter:
+  enabled: true
+readme_index:
+  enabled: true
+  remove_originals: true
+relative_links:
+  enabled: true
+  collections: true
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: study
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - PUBLISHING.md
