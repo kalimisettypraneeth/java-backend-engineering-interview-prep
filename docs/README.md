@@ -12,3 +12,7 @@ A 16-week, 80-lesson study program for senior Java and backend interviews. Three
 
 Open any published lesson for the complete reading, step-through demonstrations, quiz, explained answers and browser-saved checklist. Java 21 is the baseline. Examples use public synthetic data.
 
+
+## Additional learning examples
+
+- [Java Streams — 78 practice queries and 10 theory questions](practice/java-streams/README.md)
