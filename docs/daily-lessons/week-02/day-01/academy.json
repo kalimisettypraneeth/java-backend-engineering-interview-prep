@@ -1,0 +1,113 @@
+{
+  "filename": "CollectionsPlayground.java",
+  "quiz": [
+    {
+      "question": "Which interface models key-value associations?",
+      "options": [
+        "List",
+        "Map",
+        "Queue"
+      ],
+      "answer": 1,
+      "explanation": "Map is separate from Collection."
+    },
+    {
+      "question": "Amortized append cost?",
+      "options": [
+        "O(1)",
+        "O(n)",
+        "O(n²)"
+      ],
+      "answer": 0,
+      "explanation": "Expansion costs are distributed."
+    },
+    {
+      "question": "LinkedList indexed access?",
+      "options": [
+        "O(1)",
+        "O(log n)",
+        "O(n)"
+      ],
+      "answer": 2,
+      "explanation": "Traversal is required."
+    },
+    {
+      "question": "Initial size with capacity 100?",
+      "options": [
+        "100",
+        "0",
+        "1"
+      ],
+      "answer": 1,
+      "explanation": "Capacity is storage, not size."
+    },
+    {
+      "question": "Unmodifiable snapshot?",
+      "options": [
+        "unmodifiableList",
+        "List.copyOf",
+        "Return source"
+      ],
+      "answer": 1,
+      "explanation": "Structural changes are not reflected."
+    },
+    {
+      "question": "Linear traversal for both lists?",
+      "options": [
+        "Enhanced for",
+        "Repeated get(i)",
+        "Repeated indexOf"
+      ],
+      "answer": 0,
+      "explanation": "Iterator advances sequentially."
+    },
+    {
+      "question": "Fail-fast means thread-safe?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "answer": 1,
+      "explanation": "Diagnostic only."
+    },
+    {
+      "question": "Why save next before reversing?",
+      "options": [
+        "Preserve suffix",
+        "Allocate node",
+        "Sort"
+      ],
+      "answer": 0,
+      "explanation": "Otherwise remaining nodes may be lost."
+    },
+    {
+      "question": "Floyd compares?",
+      "options": [
+        "Values",
+        "Identity",
+        "Hash codes"
+      ],
+      "answer": 1,
+      "explanation": "Equal values may be distinct nodes."
+    },
+    {
+      "question": "subList returns?",
+      "options": [
+        "Deep copy",
+        "Backed view",
+        "Set"
+      ],
+      "answer": 1,
+      "explanation": "It is associated with backing list."
+    }
+  ],
+  "checklist": [
+    "Explain size and capacity",
+    "Compare traversal costs",
+    "Explain views and snapshots",
+    "Run wallet assertions",
+    "Solve reverse list",
+    "Solve cycle detection",
+    "Review quiz mistakes"
+  ]
+}
