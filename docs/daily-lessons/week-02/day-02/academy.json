@@ -1,0 +1,112 @@
+{
+  "filename": "HashMapPlayground.java",
+  "quiz": [
+    {
+      "question": "Equal keys must have what?",
+      "options": [
+        "Equal hash codes",
+        "Same identity",
+        "Different hashes"
+      ],
+      "answer": 0,
+      "explanation": "Equal objects must have equal hash codes."
+    },
+    {
+      "question": "Capacity 16, spread hash 33: index?",
+      "options": [
+        "0",
+        "1",
+        "15"
+      ],
+      "answer": 1,
+      "explanation": "33 & 15 = 1."
+    },
+    {
+      "question": "Default threshold at capacity 16?",
+      "options": [
+        "8",
+        "12",
+        "16"
+      ],
+      "answer": 1,
+      "explanation": "16 × 0.75 = 12."
+    },
+    {
+      "question": "Does collision imply equality?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "answer": 1,
+      "explanation": "Distinct keys can share hashes or buckets."
+    },
+    {
+      "question": "What happens to old index 1 with hash 17 when capacity doubles from 16?",
+      "options": [
+        "Stays 1",
+        "Moves to 17",
+        "Moves to 2"
+      ],
+      "answer": 1,
+      "explanation": "The old capacity bit is set."
+    },
+    {
+      "question": "What does get return for absent key or null mapping?",
+      "options": [
+        "Always exception",
+        "null in both cases",
+        "Different sentinel"
+      ],
+      "answer": 1,
+      "explanation": "Use containsKey to distinguish."
+    },
+    {
+      "question": "Is HashMap safe for concurrent writes?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "answer": 1,
+      "explanation": "Use synchronization or an appropriate concurrent design."
+    },
+    {
+      "question": "Which map preserves insertion order by default?",
+      "options": [
+        "HashMap",
+        "TreeMap",
+        "LinkedHashMap"
+      ],
+      "answer": 2,
+      "explanation": "LinkedHashMap maintains encounter order."
+    },
+    {
+      "question": "Does treeification guarantee logarithmic lookup for every key type?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "answer": 1,
+      "explanation": "Equal-hash non-comparable keys can require broader search."
+    },
+    {
+      "question": "Why avoid mutable keys?",
+      "options": [
+        "Stored hash may no longer match lookup hash",
+        "They cannot compile",
+        "They always cause resize"
+      ],
+      "answer": 0,
+      "explanation": "Key equality and hash must stay stable while stored."
+    }
+  ],
+  "checklist": [
+    "Trace hash spreading and bucket selection",
+    "Explain equality and collisions",
+    "Trace resizing and treeification",
+    "Reproduce mutable-key failure",
+    "Run wallet index assertions",
+    "Solve Subarray Sum Equals K",
+    "Solve Longest Consecutive Sequence",
+    "Review quiz and interview answers"
+  ]
+}
