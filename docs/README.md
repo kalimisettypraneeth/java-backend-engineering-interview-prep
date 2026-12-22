@@ -8,6 +8,7 @@ A 16-week, 80-lesson study program for senior Java and backend interviews. Three
 - [Day 4 — Exceptions, resource management and failure design](daily-lessons/week-01/day-04/README.md)
 - [Day 5 — Core Java assessment and backend engineering practice](daily-lessons/week-01/day-05/README.md)
 - [Day 6 — Java Collections, ArrayList and LinkedList](daily-lessons/week-02/day-01/README.md)
+- [Day 7 — HashMap internals and hashing](daily-lessons/week-02/day-02/README.md)
 - [Study roadmap](STUDY-ROADMAP.md)
 - [Learner progress](PROGRESS.md)
 
