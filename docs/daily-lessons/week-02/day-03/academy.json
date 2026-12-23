@@ -1,0 +1,112 @@
+{
+  "filename": "SetPlayground.java",
+  "quiz": [
+    {
+      "question": "What defines duplicates in HashSet?",
+      "options": [
+        "Hash alone",
+        "equals with consistent hashCode",
+        "Insertion index"
+      ],
+      "answer": 1,
+      "explanation": "Hash routes candidates; equality distinguishes them."
+    },
+    {
+      "question": "What order does LinkedHashSet preserve by default?",
+      "options": [
+        "Insertion",
+        "Numeric",
+        "Hash"
+      ],
+      "answer": 0,
+      "explanation": "Encounter order follows insertion."
+    },
+    {
+      "question": "TreeSet comparator returns zero for unequal records. What happens?",
+      "options": [
+        "Both retained",
+        "Second rejected",
+        "Always exception"
+      ],
+      "answer": 1,
+      "explanation": "The tree treats them as equivalent."
+    },
+    {
+      "question": "Which operation finds the least element strictly above x?",
+      "options": [
+        "ceiling",
+        "floor",
+        "higher"
+      ],
+      "answer": 2,
+      "explanation": "Higher is strict; ceiling includes equality."
+    },
+    {
+      "question": "Why avoid subtraction in a comparator?",
+      "options": [
+        "Overflow",
+        "Allocation always",
+        "It cannot compile"
+      ],
+      "answer": 0,
+      "explanation": "Overflow can reverse the sign."
+    },
+    {
+      "question": "What does retainAll do?",
+      "options": [
+        "Union",
+        "Intersection in place",
+        "Sort"
+      ],
+      "answer": 1,
+      "explanation": "It removes elements not present in the other collection."
+    },
+    {
+      "question": "Does a TreeSet range view copy elements?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "answer": 1,
+      "explanation": "It is backed by the original set."
+    },
+    {
+      "question": "What is the usual TreeSet contains complexity?",
+      "options": [
+        "O(log n) comparisons",
+        "O(1) guaranteed",
+        "O(n²)"
+      ],
+      "answer": 0,
+      "explanation": "Balanced tree height is logarithmic."
+    },
+    {
+      "question": "Can an in-memory set guarantee distributed idempotency?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "answer": 1,
+      "explanation": "It is local and volatile."
+    },
+    {
+      "question": "Which comparator expression reverses only amount before ID tie-break?",
+      "options": [
+        "comparingLong(...).reversed().thenComparing(...)",
+        "comparingLong(...).thenComparing(...).reversed()"
+      ],
+      "answer": 0,
+      "explanation": "Reversing before chaining leaves the ID order ascending."
+    }
+  ],
+  "checklist": [
+    "Explain set equality and hash routing",
+    "Trace tree insertion and navigation",
+    "Compare insertion order and sorted order",
+    "Fix comparator overflow and missing tie-break",
+    "Run wallet example with assertions",
+    "Solve Intersection of Two Arrays",
+    "Solve Merge Intervals",
+    "Review assessment and production scenario"
+  ]
+}
