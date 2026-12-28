@@ -1,0 +1,67 @@
+{
+  "filename": "JvmPlayground.java",
+  "quiz": [
+    {
+      "question": "Does reading an inlined compile-time constant initialize its declaring class?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "answer": 1,
+      "explanation": "A constant variable can be embedded in the caller bytecode."
+    },
+    {
+      "question": "What identifies a runtime class?",
+      "options": [
+        "Name only",
+        "Name and defining loader"
+      ],
+      "answer": 1,
+      "explanation": "Different defining loaders can create distinct types with the same name."
+    },
+    {
+      "question": "What does verification check?",
+      "options": [
+        "Bytecode structural and type safety",
+        "Business correctness"
+      ],
+      "answer": 0,
+      "explanation": "Verification is not a business logic test."
+    },
+    {
+      "question": "When can resolution happen?",
+      "options": [
+        "Only before initialization",
+        "Lazily when needed"
+      ],
+      "answer": 1,
+      "explanation": "The JVM permits deferred resolution."
+    },
+    {
+      "question": "What usually follows a failed static initializer on later active use?",
+      "options": [
+        "Automatic retry",
+        "NoClassDefFoundError"
+      ],
+      "answer": 1,
+      "explanation": "The class is marked erroneous."
+    },
+    {
+      "question": "Is Metaspace the entire JVM heap?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "answer": 1,
+      "explanation": "HotSpot uses native Metaspace for much class metadata."
+    }
+  ],
+  "checklist": [
+    "Trace loading, linking and initialization",
+    "Inspect bytecode with javap",
+    "Run lab with assertions",
+    "Diagnose linkage failures",
+    "Solve Valid Parentheses and Binary Search",
+    "Review quiz"
+  ]
+}
