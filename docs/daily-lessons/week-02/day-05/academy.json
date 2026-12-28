@@ -1,0 +1,65 @@
+{
+  "filename": "StreamsPlayground.java",
+  "quiz": [
+    {
+      "question": "When do intermediate operations normally evaluate?",
+      "options": [
+        "Terminal operation",
+        "Immediately"
+      ],
+      "answer": 0,
+      "explanation": "Streams are lazy."
+    },
+    {
+      "question": "Which operation flattens nested streams?",
+      "options": [
+        "flatMap",
+        "map"
+      ],
+      "answer": 0,
+      "explanation": "flatMap combines nested streams."
+    },
+    {
+      "question": "Which reduction is not associative?",
+      "options": [
+        "Subtraction",
+        "Integer addition"
+      ],
+      "answer": 0,
+      "explanation": "Grouping changes subtraction results."
+    },
+    {
+      "question": "Does Stream.toList return a mutable list?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "answer": 0,
+      "explanation": "It is unmodifiable."
+    },
+    {
+      "question": "What does two-argument toMap do with duplicate keys?",
+      "options": [
+        "Throws",
+        "Keeps first"
+      ],
+      "answer": 0,
+      "explanation": "A merge function is needed."
+    },
+    {
+      "question": "Does parallelStream guarantee speedup?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "answer": 0,
+      "explanation": "Coordination overhead can dominate."
+    }
+  ],
+  "checklist": [
+    "Read core concepts (55 min)",
+    "Compile and run lab (45 min)",
+    "Complete both DSA problems (55 min)",
+    "Review interview questions and quiz (25 min)"
+  ]
+}
