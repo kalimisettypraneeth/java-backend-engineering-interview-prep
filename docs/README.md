@@ -10,6 +10,8 @@ A 16-week, 80-lesson study program for senior Java and backend interviews. Three
 - [Day 6 — Java Collections, ArrayList and LinkedList](daily-lessons/week-02/day-01/README.md)
 - [Day 7 — HashMap internals and hashing](daily-lessons/week-02/day-02/README.md)
 - [Day 8 — Sets, ordering and comparator contracts](daily-lessons/week-02/day-03/README.md)
+- [Day 9 — Generics and type safety](daily-lessons/week-02/day-04/README.md)
+- [Day 10 — Streams, lambdas and functional programming](daily-lessons/week-02/day-05/README.md)
 - [Day 11 — JVM architecture and class loading](daily-lessons/week-03/day-01/README.md)
 - [Study roadmap](STUDY-ROADMAP.md)
 - [Learner progress](PROGRESS.md)
