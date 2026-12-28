@@ -1,0 +1,56 @@
+{
+  "filename": "GenericsPlayground.java",
+  "quiz": [
+    {
+      "question": "Is List<Integer> a subtype of List<Number>?",
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "answer": 0,
+      "explanation": "Invariance prevents unsafe writes."
+    },
+    {
+      "question": "Which bound produces Number values?",
+      "options": [
+        "? extends Number",
+        "? super Number"
+      ],
+      "answer": 0,
+      "explanation": "An upper bound permits reading as Number."
+    },
+    {
+      "question": "What is unbounded T erased to?",
+      "options": [
+        "Object",
+        "String"
+      ],
+      "answer": 0,
+      "explanation": "Unbounded type variables erase to Object."
+    },
+    {
+      "question": "Can raw types cause heap pollution?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "answer": 0,
+      "explanation": "Unchecked operations bypass generic checks."
+    },
+    {
+      "question": "Which bound consumes Integer?",
+      "options": [
+        "? super Integer",
+        "? extends Integer"
+      ],
+      "answer": 0,
+      "explanation": "A lower bound permits Integer insertion."
+    }
+  ],
+  "checklist": [
+    "Read core concepts (55 min)",
+    "Compile and run lab (45 min)",
+    "Complete both DSA problems (55 min)",
+    "Review interview questions and quiz (25 min)"
+  ]
+}
